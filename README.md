@@ -720,6 +720,7 @@ regulatory/compliance work.
 
 ## License
 
-Add the license that applies to your repository before publishing it. Do
-not imply that the project is open source under a particular license
-unless you have selected one.
+Author
+Ayush Chandrawar
+
+AI Engineer | Software Engineer | Java | Spring Boot | Microservices | Kafka
